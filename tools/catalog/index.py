@@ -1,0 +1,1 @@
+"""Index tooling extension point."""

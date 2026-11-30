@@ -1,0 +1,1 @@
+"""Publish tooling extension point."""

@@ -1,0 +1,1 @@
+"""Manifest tooling extension point."""

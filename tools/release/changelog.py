@@ -1,0 +1,1 @@
+"""Changelog tooling extension point."""
