@@ -1,0 +1,16 @@
+{
+  "name": "bangladesh",
+  "kind": "monorepo-scaffold",
+  "generated": "2026-11-30",
+  "python_requires": ">=3.10",
+  "packages": [
+    "bangladesh-schema",
+    "bangladesh-data",
+    "bangladesh-sdk",
+    "bangladesh-catalog",
+    "bangladesh-cli",
+    "bangladesh-search",
+    "bangladesh-api"
+  ],
+  "file_count": 343
+}

@@ -1,0 +1,14 @@
+line-length = 88
+target-version = "py310"
+src = ["packages/*/src"]
+
+[lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[lint.per-file-ignores]
+"../packages/bangladesh-cli/src/bangladesh_cli/app.py" = ["B008"]
+
+[format]
+quote-style = "double"
+indent-style = "space"

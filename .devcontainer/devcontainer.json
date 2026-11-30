@@ -1,0 +1,11 @@
+{
+  "name": "Bangladesh Python Workspace",
+  "build": { "dockerfile": "Dockerfile" },
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "extensions": ["charliermarsh.ruff", "ms-python.python"]
+    }
+  },
+  "postCreateCommand": "uv sync --all-packages --all-groups"
+}
