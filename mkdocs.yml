@@ -1,0 +1,50 @@
+site_name: বাংলাদেশ · Bangladesh
+site_description: Bangladesh Open Data & Developer Ecosystem
+site_url: https://<organization>.github.io/bangladesh/
+repo_url: https://github.com/<organization>/bangladesh
+repo_name: <organization>/bangladesh
+language: en
+strict: true
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Install: getting-started/installation.md
+      - Quickstart: getting-started/quickstart.md
+  - Architecture:
+      - Overview: architecture/overview.md
+      - Monorepo: architecture/monorepo.md
+      - Dependencies: architecture/dependencies.md
+  - Packages:
+      - bangladesh-data: packages/data.md
+      - bangladesh-sdk: packages/sdk.md
+      - Catalog: packages/catalog.md
+      - CLI: packages/cli.md
+      - API: packages/api.md
+  - Datasets:
+      - Overview: datasets/overview.md
+      - Licensing: data-governance/licensing.md
+  - Localization: localization/bengali.md
+  - Contributing: contributing/index.md
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Noto Sans Bengali
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+extra_css:
+  - assets/stylesheets/bengali.css
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.highlight

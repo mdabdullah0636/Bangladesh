@@ -1,0 +1,14 @@
+/* Use a properly licensed Noto Sans Bengali webfont source in production. */
+:root {
+  --md-text-font: "Noto Sans Bengali", "Noto Sans", sans-serif;
+}
+body,
+.md-typeset {
+  font-family: "Noto Sans Bengali", "Noto Sans", sans-serif;
+  font-feature-settings: "kern";
+  text-rendering: optimizeLegibility;
+}
+code,
+pre {
+  font-family: "Roboto Mono", monospace;
+}
