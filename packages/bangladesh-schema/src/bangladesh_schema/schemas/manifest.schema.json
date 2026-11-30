@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bangladesh:schema:manifest:1.0.0",
+  "title": "Bangladesh Dataset Manifest",
+  "type": "object",
+  "required": ["manifest_version", "datasets"],
+  "properties": {
+    "manifest_version": { "type": "string", "minLength": 1 },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "path"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "path": { "type": "string", "minLength": 1 },
+          "format": {
+            "enum": ["json", "jsonl", "csv", "yaml", "geojson", "parquet"]
+          },
+          "domain": { "type": "string", "minLength": 1 },
+          "version": { "type": "string", "minLength": 1 },
+          "status": {
+            "enum": [
+              "development",
+              "unverified",
+              "reviewed",
+              "verified",
+              "deprecated",
+              "archived"
+            ]
+          },
+          "schema": { "type": ["string", "null"] },
+          "license": { "type": ["object", "null"] },
+          "checksum": { "type": ["string", "null"] }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

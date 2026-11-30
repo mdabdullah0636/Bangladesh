@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bangladesh:schema:administrative-record:1.0.0",
+  "title": "Bangladesh Administrative Record",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "code",
+    "level",
+    "name",
+    "parent_id",
+    "provenance",
+    "metadata"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": {
+      "enum": [
+        "country",
+        "division",
+        "district",
+        "upazila",
+        "municipality",
+        "ward",
+        "union",
+        "village",
+        "thana"
+      ]
+    },
+    "code": { "type": "string", "minLength": 1 },
+    "level": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 8
+    },
+    "name": { "$ref": "#/$defs/localizedName" },
+    "parent_id": { "type": ["string", "null"] },
+    "attributes": { "type": "object", "additionalProperties": true },
+    "geometry": { "type": ["object", "null"] },
+    "provenance": { "$ref": "#/$defs/provenance" },
+    "metadata": {
+      "type": "object",
+      "required": ["schema_version", "dataset_version", "status"],
+      "properties": {
+        "schema_version": { "type": "string", "minLength": 1 },
+        "dataset_version": { "type": "string", "minLength": 1 },
+        "status": {
+          "enum": [
+            "development",
+            "unverified",
+            "reviewed",
+            "verified",
+            "deprecated",
+            "archived"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "localizedName": {
+      "type": "object",
+      "properties": {
+        "bn": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      },
+      "anyOf": [
+        { "required": ["bn"] },
+        { "required": ["en"] }
+      ],
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string", "minLength": 1 },
+        "source_url": { "type": ["string", "null"], "format": "uri" },
+        "retrieved_at": { "type": ["string", "null"], "format": "date-time" },
+        "verified_at": { "type": ["string", "null"], "format": "date-time" },
+        "license": { "type": ["object", "null"] }
+      },
+      "additionalProperties": false
+    }
+  }
+}
