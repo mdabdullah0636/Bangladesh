@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bangladesh:dataset-schema:organization:1.0.0",
+  "title": "Organization Record",
+  "type": "object",
+  "required": ["id", "name", "organization_type", "provenance"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": {
+      "type": "object",
+      "properties": {
+        "bn": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      },
+      "anyOf": [
+        { "required": ["bn"] },
+        { "required": ["en"] }
+      ],
+      "additionalProperties": false
+    },
+    "organization_type": { "type": "string", "minLength": 1 },
+    "parent_id": { "type": ["string", "null"] },
+    "attributes": { "type": "object", "additionalProperties": true },
+    "provenance": { "$ref": "#/$defs/provenance" },
+    "metadata": { "type": "object", "additionalProperties": true }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string", "minLength": 1 },
+        "source_url": { "type": ["string", "null"], "format": "uri" },
+        "retrieved_at": { "type": ["string", "null"], "format": "date-time" },
+        "verified_at": { "type": ["string", "null"], "format": "date-time" },
+        "license": { "type": ["object", "null"] }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bangladesh:dataset-schema:administrative:1.0.0",
+  "title": "Administrative Record",
+  "type": "object",
+  "required": ["id", "type", "name", "parent_id", "provenance"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": {
+      "enum": [
+        "country",
+        "division",
+        "district",
+        "upazila",
+        "municipality",
+        "ward",
+        "union",
+        "village",
+        "thana"
+      ]
+    },
+    "code": { "type": ["string", "null"] },
+    "level": { "type": ["integer", "null"], "minimum": 0, "maximum": 8 },
+    "name": {
+      "type": "object",
+      "properties": {
+        "bn": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      },
+      "anyOf": [
+        { "required": ["bn"] },
+        { "required": ["en"] }
+      ],
+      "additionalProperties": false
+    },
+    "parent_id": { "type": ["string", "null"] },
+    "attributes": { "type": "object", "additionalProperties": true },
+    "geometry": { "type": ["object", "null"] },
+    "provenance": { "$ref": "#/$defs/provenance" },
+    "metadata": { "type": "object", "additionalProperties": true }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string", "minLength": 1 },
+        "source_url": { "type": ["string", "null"], "format": "uri" },
+        "retrieved_at": { "type": ["string", "null"], "format": "date-time" },
+        "verified_at": { "type": ["string", "null"], "format": "date-time" },
+        "license": { "type": ["object", "null"] }
+      },
+      "additionalProperties": false
+    }
+  }
+}

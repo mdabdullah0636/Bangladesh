@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bangladesh:dataset-schema:dataset:1.0.0",
+  "title": "Dataset Metadata",
+  "type": "object",
+  "required": ["id", "name", "domain", "version", "provenance", "license"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^bd\\.[a-z0-9_]+(\\.[a-z0-9_-]+)+$"
+    },
+    "name": {
+      "type": "object",
+      "properties": {
+        "bn": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      },
+      "anyOf": [
+        { "required": ["bn"] },
+        { "required": ["en"] }
+      ],
+      "additionalProperties": false
+    },
+    "domain": { "type": "string", "minLength": 1 },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][0-9A-Za-z.-]+)?$"
+    },
+    "status": {
+      "enum": [
+        "development",
+        "unverified",
+        "reviewed",
+        "verified",
+        "deprecated",
+        "archived"
+      ]
+    },
+    "provenance": { "$ref": "#/$defs/provenance" },
+    "license": { "type": ["object", "null"] }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string", "minLength": 1 },
+        "source_url": { "type": ["string", "null"], "format": "uri" },
+        "retrieved_at": { "type": ["string", "null"], "format": "date-time" },
+        "verified_at": { "type": ["string", "null"], "format": "date-time" },
+        "license": { "type": ["object", "null"] }
+      },
+      "additionalProperties": false
+    }
+  }
+}
