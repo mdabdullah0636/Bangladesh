@@ -1,0 +1,23 @@
+name: Publish bangladesh-data
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: startsWith(github.event.release.tag_name, 'bangladesh-data-v')
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/bangladesh-data
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: uv build --package bangladesh-data
+      - uses: pypa/gh-action-pypi-publish@release/v1

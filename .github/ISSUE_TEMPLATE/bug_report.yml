@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible software defect.
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package and version
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior

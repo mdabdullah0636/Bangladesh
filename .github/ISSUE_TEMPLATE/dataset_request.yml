@@ -1,0 +1,24 @@
+name: Dataset request
+description: Request a new Bangladesh dataset.
+body:
+  - type: input
+    id: dataset
+    attributes:
+      label: Dataset name/domain
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Prefer an authoritative source.
+  - type: input
+    id: license
+    attributes:
+      label: License or redistribution terms
+  - type: textarea
+    id: fields
+    attributes:
+      label: Expected fields and use case
+    validations:
+      required: true
