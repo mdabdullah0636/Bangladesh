@@ -1,0 +1,33 @@
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.ruff]
+extend = ".config/ruff.toml"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "packages"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers --import-mode=importlib"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.coverage.run]
+branch = true
+source = ["bangladesh_schema", "bangladesh_data", "bangladesh_sdk", "bangladesh_catalog", "bangladesh_search"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3",
+  "pytest-cov>=6",
+  "pytest-asyncio>=0.24",
+  "ruff>=0.9",
+  "mypy>=1.13",
+  "pre-commit>=4",
+  "reuse>=5",
+  "types-jsonschema>=4.26.0.20261006",
+]
+docs = ["mkdocs-material>=9", "mkdocstrings[python]>=0.27"]
