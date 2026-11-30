@@ -1,0 +1,6 @@
+"""Stable country-level constants."""
+
+COUNTRY_CODE_ALPHA2 = "BD"
+COUNTRY_CODE_ALPHA3 = "BGD"
+DEFAULT_LOCALE = "bn-BD"
+SUPPORTED_LOCALES = ("bn-BD", "en-BD")

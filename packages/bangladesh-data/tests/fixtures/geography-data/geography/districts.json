@@ -1,0 +1,52 @@
+[
+  {
+    "id": "BD-ADM-DIS-DHA",
+    "type": "district",
+    "code": "10-01",
+    "level": 2,
+    "name": { "bn": "ঢাকা", "en": "Dhaka" },
+    "parent_id": "BD-ADM-DIV-DHA",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIS-CTG",
+    "type": "district",
+    "code": "20-01",
+    "level": 2,
+    "name": { "bn": "চট্টগ্রাম", "en": "Chattogram" },
+    "parent_id": "BD-ADM-DIV-CTG",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+"""Transliteration localization extension point."""

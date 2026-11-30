@@ -1,0 +1,202 @@
+[
+  {
+    "id": "BD-ADM-DIV-DHA",
+    "type": "division",
+    "code": "10",
+    "level": 1,
+    "name": { "bn": "ঢাকা", "en": "Dhaka" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIV-CTG",
+    "type": "division",
+    "code": "20",
+    "level": 1,
+    "name": { "bn": "চট্টগ্রাম", "en": "Chattogram" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIV-RAJ",
+    "type": "division",
+    "code": "30",
+    "level": 1,
+    "name": { "bn": "রাজশাহী", "en": "Rajshahi" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIV-KHU",
+    "type": "division",
+    "code": "40",
+    "level": 1,
+    "name": { "bn": "খুলনা", "en": "Khulna" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIV-BAR",
+    "type": "division",
+    "code": "50",
+    "level": 1,
+    "name": { "bn": "বরিশাল", "en": "Barishal" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIV-SYL",
+    "type": "division",
+    "code": "60",
+    "level": 1,
+    "name": { "bn": "সিলেট", "en": "Sylhet" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIV-RAN",
+    "type": "division",
+    "code": "70",
+    "level": 1,
+    "name": { "bn": "রংপুর", "en": "Rangpur" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  },
+  {
+    "id": "BD-ADM-DIV-MYM",
+    "type": "division",
+    "code": "80",
+    "level": 1,
+    "name": { "bn": "ময়মনসিংহ", "en": "Mymensingh" },
+    "parent_id": "BD",
+    "attributes": {},
+    "provenance": {
+      "source": "bangladesh-data-test-fixture",
+      "source_url": null,
+      "retrieved_at": "2026-11-30T00:00:00Z",
+      "verified_at": null,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    "metadata": {
+      "schema_version": "1.0.0",
+      "dataset_version": "0.1.0",
+      "status": "unverified"
+    }
+  }
+]

@@ -1,0 +1,2 @@
+recursive-include src/bangladesh_data/resources *.json *.md
+include README.md LICENSE

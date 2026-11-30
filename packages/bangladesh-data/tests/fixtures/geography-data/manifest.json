@@ -1,0 +1,34 @@
+{
+  "manifest_version": "2.0.0",
+  "schema": "urn:bangladesh:schema:manifest:1.0.0",
+  "datasets": [
+    {
+      "id": "bd.geography.divisions",
+      "path": "geography/divisions.json",
+      "format": "json",
+      "domain": "geography",
+      "version": "0.1.0",
+      "status": "unverified",
+      "schema": "urn:bangladesh:schema:administrative-record:1.0.0",
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    },
+    {
+      "id": "bd.geography.districts",
+      "path": "geography/districts.json",
+      "format": "json",
+      "domain": "geography",
+      "version": "0.1.0",
+      "status": "unverified",
+      "schema": "urn:bangladesh:schema:administrative-record:1.0.0",
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT",
+        "redistribution": "allowed"
+      }
+    }
+  ]
+}

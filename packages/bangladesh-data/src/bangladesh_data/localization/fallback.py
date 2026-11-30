@@ -1,0 +1,1 @@
+"""Fallback localization extension point."""

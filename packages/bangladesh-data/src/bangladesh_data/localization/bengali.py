@@ -1,0 +1,1 @@
+"""Bengali localization extension point."""
